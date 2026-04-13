@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"/>
+<title>🔥 Hot Codes · 墾丁</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+body{background:#f7f7f7;font-family:'Noto Sans TC',sans-serif;color:#1a1a1a;}
+a{text-decoration:none;color:inherit;}
+button{font-family:'Noto Sans TC',sans-serif;}
+#app{max-width:480px;margin:0 auto;min-height:100vh;background:#f7f7f7;position:relative;}
+
+/* ── TOP NAV ── */
+#topnav{background:#fff;padding:0 16px;display:flex;align-items:center;justify-content:space-between;height:54px;position:sticky;top:0;z-index:100;border-bottom:1px solid #eee;}
+.nav-logo{display:flex;align-items:center;gap:6px;}
+.nav-logo-fire{font-size:22px;}
+.nav-logo-text{font-weight:900;font-size:20px;color:#FF5A1F;letter-spacing:-.5px;}
+.nav-wallet{background:#FF5A1F;border:none;color:#fff;border-radius:20px;padding:7px 14px;font-size:12px;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:5px;}
+.nav-wallet-count{background:#fff;color:#FF5A1F;border-radius:99px;padding:0 6px;font-size:11px;font-weight:800;min-width:18px;text-align:center;}
+
+/* ── HERO BANNER ── */
+#hero{background:linear-gradient(135deg,#FF5A1F,#FF8C42);padding:22px 18px 18px;color:#fff;}
+.hero-sub{font-size:11px;opacity:.75;letter-spacing:1.5px;margin-bottom:4px;}
+.hero-title{font-weight:900;font-size:24px;margin-bottom:4px;}
+.hero-desc{font-size:12px;opacity:.8;margin-bottom:16px;}
+.hero-plan-row{display:flex;gap:6px;}
+.hero-plan-btn{flex:1;background:rgba(255,255,255,.15);border:1.5px solid rgba(255,255,255,.3);border-radius:12px;color:#fff;font-weight:700;font-size:11px;padding:8px 4px;cursor:pointer;text-align:center;transition:all .2s;}
+.hero-plan-btn.on{background:rgba(255,255,255,.3);border-color:#fff;}
+.hero-plan-em{font-size:16px;margin-bottom:2px;}
+.hero-plan-rebate{font-size:13px;font-weight:800;}
+.hero-plan-name{font-size:9px;opacity:.8;margin-top:1px;}
+.hero-rebate-note{margin-top:10px;background:rgba(0,0,0,.18);border-radius:10px;padding:8px 12px;font-size:11px;text-align:center;}
+
+/* ── SEARCH BAR ── */
+#searchbar{background:#fff;padding:12px 16px;border-bottom:1px solid #eee;}
+.search-input{width:100%;background:#f1f1f1;border:none;border-radius:22px;padding:10px 16px 10px 38px;font-size:13px;color:#333;outline:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23aaa' viewBox='0 0 16 16'%3E%3Cpath d='M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.099zm-5.242 1.156a5.5 5.5 0 1 1 0-11 5.5 5.5 0 0 1 0 11z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:12px center;}
+
+/* ── CATEGORY TABS ── */
+#cattabs{background:#fff;border-bottom:1px solid #eee;overflow-x:auto;scrollbar-width:none;}
+#cattabs::-webkit-scrollbar{display:none;}
+.cat-inner{display:flex;padding:0 12px;}
+.cat-btn{flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 14px;border:none;background:transparent;cursor:pointer;position:relative;color:#666;font-size:11px;font-weight:600;border-bottom:2.5px solid transparent;transition:color .2s;}
+.cat-btn.on{color:#FF5A1F;border-bottom-color:#FF5A1F;}
+.cat-btn-icon{font-size:20px;}
+
+/* ── SECTION ── */
+.sec-head{display:flex;justify-content:space-between;align-items:center;padding:18px 16px 10px;}
+.sec-title{font-weight:800;font-size:16px;}
+.sec-count{color:#aaa;font-size:12px;font-weight:400;margin-left:4px;}
+.sec-more{color:#FF5A1F;font-size:12px;font-weight:600;}
+
+/* ── FEATURED HORIZONTAL SCROLL ── */
+.feat-scroll{overflow-x:auto;padding:0 16px 16px;scrollbar-width:none;display:flex;gap:12px;}
+.feat-scroll::-webkit-scrollbar{display:none;}
+.feat-card{flex-shrink:0;width:220px;background:#fff;border-radius:16px;overflow:hidden;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.08);transition:transform .15s;}
+.feat-card:hover{transform:translateY(-2px);}
+.feat-card-img{height:130px;display:flex;align-items:center;justify-content:center;font-size:56px;position:relative;overflow:hidden;}
+.feat-card-badge{position:absolute;top:10px;left:10px;background:#FF5A1F;color:#fff;border-radius:6px;padding:3px 8px;font-size:10px;font-weight:700;}
+.feat-card-body{padding:12px;}
+.feat-card-cat{font-size:10px;color:#FF5A1F;font-weight:600;margin-bottom:3px;}
+.feat-card-title{font-weight:700;font-size:13px;line-height:1.4;margin-bottom:6px;color:#111;}
+.feat-card-merchant{font-size:10px;color:#999;margin-bottom:8px;}
+.feat-card-bottom{display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #f5f5f5;padding-top:8px;}
+.feat-card-price{font-weight:900;font-size:16px;color:#FF5A1F;}
+.feat-card-orig{font-size:10px;color:#ccc;text-decoration:line-through;}
+.feat-card-stars{font-size:10px;color:#F59E0B;}
+
+/* ── GRID CARDS ── */
+.grid-wrap{padding:0 16px 16px;display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.grid-card{background:#fff;border-radius:16px;overflow:hidden;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.07);transition:transform .15s;}
+.grid-card:hover{transform:translateY(-2px);}
+.grid-card-img{height:100px;display:flex;align-items:center;justify-content:center;font-size:44px;position:relative;}
+.grid-card-save{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.5);color:#fff;border-radius:6px;padding:2px 6px;font-size:9px;font-weight:700;}
+.grid-card-body{padding:10px 12px;}
+.grid-card-title{font-weight:700;font-size:12px;line-height:1.4;margin-bottom:4px;color:#111;}
+.grid-card-area{font-size:10px;color:#999;margin-bottom:6px;}
+.grid-card-tags{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px;}
+.grid-card-tag{background:#FFF3EE;color:#FF5A1F;border-radius:4px;padding:2px 6px;font-size:9px;font-weight:600;}
+.grid-card-price{font-weight:900;font-size:15px;color:#FF5A1F;}
+.grid-card-orig{font-size:10px;color:#ccc;text-decoration:line-through;}
+
+/* ── LIST CARDS ── */
+.list-wrap{padding:0 16px 16px;display:flex;flex-direction:column;gap:10px;}
+.list-card{background:#fff;border-radius:16px;overflow:hidden;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.07);display:flex;transition:transform .15s;}
+.list-card:hover{transform:translateY(-2px);}
+.list-card-img{width:110px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:48px;position:relative;}
+.list-card-save{position:absolute;top:8px;left:8px;background:#FF5A1F;color:#fff;border-radius:6px;padding:2px 6px;font-size:9px;font-weight:700;}
+.list-card-body{flex:1;padding:12px 12px;}
+.list-card-cat{font-size:10px;color:#FF5A1F;font-weight:600;margin-bottom:2px;}
+.list-card-title{font-weight:700;font-size:13px;line-height:1.4;margin-bottom:4px;}
+.list-card-merchant{font-size:10px;color:#999;margin-bottom:6px;}
+.list-card-tags{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:8px;}
+.list-card-tag{background:#f5f5f5;color:#666;border-radius:4px;padding:2px 6px;font-size:9px;}
+.list-card-bottom{display:flex;justify-content:space-between;align-items:flex-end;}
+.list-card-price{font-weight:900;font-size:16px;color:#FF5A1F;}
+.list-card-orig{font-size:10px;color:#ccc;text-decoration:line-through;}
+.list-card-stars{font-size:10px;color:#F59E0B;}
+
+/* ── WALLET ── */
+#wallet-view{display:none;padding:16px;}
+.wallet-title{font-weight:800;font-size:18px;margin-bottom:16px;}
+.wallet-empty{text-align:center;padding:60px 20px;color:#ccc;}
+.wallet-empty-icon{font-size:64px;margin-bottom:16px;}
+.wallet-empty-text{font-size:16px;font-weight:700;color:#bbb;margin-bottom:8px;}
+.wallet-empty-btn{margin-top:20px;background:#FF5A1F;border:none;color:#fff;border-radius:99px;padding:12px 32px;font-size:14px;font-weight:700;cursor:pointer;}
+.wallet-item{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.07);display:flex;margin-bottom:10px;}
+.wallet-item-em{width:80px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:36px;}
+.wallet-item-body{flex:1;padding:12px;}
+.wallet-item-title{font-weight:700;font-size:13px;margin-bottom:2px;}
+.wallet-item-sub{font-size:11px;color:#999;margin-bottom:6px;}
+.wallet-item-price{font-weight:800;font-size:14px;color:#FF5A1F;}
+.wallet-item-exp{font-size:10px;color:#bbb;margin-left:8px;}
+.wallet-item-qr-btn{padding:6px 16px 6px 10px;display:flex;align-items:center;justify-content:center;}
+.wallet-item-qr-btn button{background:#FFF3EE;border:none;color:#FF5A1F;border-radius:10px;padding:8px 14px;font-weight:700;font-size:12px;cursor:pointer;}
+
+/* ── MODAL ── */
+#overlay{position:fixed;inset:0;z-index:500;background:rgba(0,0,0,.6);backdrop-filter:blur(4px);display:none;align-items:flex-end;justify-content:center;}
+#modal{width:100%;max-width:480px;max-height:96vh;overflow-y:auto;background:#fff;border-radius:24px 24px 0 0;animation:su .3s cubic-bezier(.32,.72,0,1);}
+@keyframes su{from{transform:translateY(100%)}to{transform:translateY(0)}}
+
+/* Modal hero image area */
+.m-hero{position:relative;height:200px;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.m-hero-em{font-size:90px;filter:drop-shadow(0 8px 24px rgba(0,0,0,.2));}
+.m-hero-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 50%,rgba(0,0,0,.4));}
+.m-hero-close{position:absolute;top:14px;right:14px;background:rgba(0,0,0,.4);border:none;color:#fff;border-radius:99px;width:32px;height:32px;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+.m-hero-bottom{position:absolute;bottom:0;left:0;right:0;padding:14px 18px;}
+.m-hero-cat{font-size:10px;color:rgba(255,255,255,.8);font-weight:700;letter-spacing:1.5px;margin-bottom:3px;}
+.m-hero-title{color:#fff;font-weight:900;font-size:18px;line-height:1.3;}
+
+/* Modal body */
+.m-body{padding:18px;}
+
+/* Merchant row */
+.m-merchant{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #f5f5f5;margin-bottom:14px;}
+.m-merchant-avatar{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;}
+.m-merchant-name{font-weight:700;font-size:14px;}
+.m-merchant-area{font-size:11px;color:#999;margin-top:2px;}
+.m-merchant-badge{margin-left:auto;background:#E8F5E9;color:#2E7D32;border-radius:6px;padding:4px 10px;font-size:11px;font-weight:700;}
+
+/* Stars & reviews */
+.m-stars{display:flex;align-items:center;gap:6px;margin-bottom:14px;}
+.m-stars-val{font-weight:800;font-size:16px;color:#F59E0B;}
+.m-stars-row{color:#F59E0B;font-size:14px;}
+.m-stars-count{font-size:12px;color:#999;}
+
+/* Tags */
+.m-tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px;}
+.m-tag{background:#FFF3EE;color:#FF5A1F;border-radius:8px;padding:5px 10px;font-size:11px;font-weight:600;}
+
+/* Price box */
+.m-price-box{background:#FFF8F5;border-radius:16px;padding:16px;margin-bottom:16px;border:1.5px solid #FFD4BE;}
+.m-price-plan{font-size:11px;color:#FF5A1F;font-weight:700;margin-bottom:4px;}
+.m-price-main{font-weight:900;font-size:32px;color:#FF5A1F;line-height:1;}
+.m-price-orig{font-size:13px;color:#bbb;text-decoration:line-through;margin-top:4px;}
+.m-price-save{margin-top:6px;background:#FF5A1F;color:#fff;border-radius:6px;padding:4px 10px;font-size:11px;font-weight:700;display:inline-block;}
+.m-plan-compare{display:flex;gap:6px;margin-top:12px;}
+.m-plan-item{flex:1;text-align:center;padding:8px 4px;border-radius:10px;border:1.5px solid #eee;}
+.m-plan-item.me{border-color:#FF5A1F;background:#FFF3EE;}
+.m-plan-em{font-size:14px;}
+.m-plan-price{font-weight:800;font-size:11px;margin-top:2px;}
+.m-plan-name{font-size:9px;color:#aaa;margin-top:1px;}
+
+/* Desc */
+.m-desc-title{font-weight:800;font-size:15px;margin-bottom:10px;}
+.m-desc-text{font-size:13px;color:#444;line-height:1.8;margin-bottom:16px;}
+
+/* Highlights (Klook style) */
+.m-highlights{margin-bottom:16px;}
+.m-highlight-item{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px;}
+.m-highlight-icon{font-size:18px;flex-shrink:0;margin-top:1px;}
+.m-highlight-text{font-size:13px;color:#333;line-height:1.5;}
+.m-highlight-text strong{color:#111;}
+
+/* Includes / Excludes */
+.m-inc-title{font-weight:700;font-size:13px;margin-bottom:8px;display:flex;align-items:center;gap:6px;}
+.m-inc-item{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:#444;margin-bottom:6px;line-height:1.5;}
+.m-inc-dot{flex-shrink:0;margin-top:3px;}
+
+/* Pay mode toggle */
+.m-pay-toggle{display:flex;gap:8px;margin-bottom:12px;}
+.m-pay-btn{flex:1;padding:11px 8px;border-radius:12px;border:1.5px solid #eee;background:#fff;font-weight:600;font-size:12px;cursor:pointer;color:#888;transition:all .2s;text-align:center;}
+.m-pay-btn.on{border-color:#FF5A1F;background:#FFF3EE;color:#FF5A1F;}
+
+/* Info sections */
+.m-section{margin-bottom:14px;border-radius:14px;overflow:hidden;border:1px solid #eee;}
+.m-section-btn{width:100%;display:flex;align-items:center;gap:10px;padding:13px 16px;border:none;background:#fff;cursor:pointer;text-align:left;}
+.m-section-icon{font-size:18px;}
+.m-section-label{flex:1;font-weight:700;font-size:13px;color:#111;}
+.m-section-arrow{color:#ccc;font-size:13px;transition:transform .2s;}
+.m-section-arrow.open{transform:rotate(180deg);}
+.m-section-body{display:none;padding:0 16px 14px;background:#fafafa;}
+.m-section-body.open{display:block;}
+
+/* Payment methods */
+.m-pay-methods{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;}
+.m-pay-method{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;border:1px solid #eee;}
+.m-pay-method-icon{font-size:22px;}
+.m-pay-method-name{font-weight:700;font-size:12px;}
+.m-pay-method-sub{font-size:10px;color:#aaa;margin-top:1px;}
+.m-notice{border-radius:10px;padding:10px 12px;font-size:11px;line-height:1.7;}
+
+/* Invoice */
+.m-invoice-item{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:10px;margin-bottom:6px;}
+.m-invoice-icon{font-size:14px;flex-shrink:0;}
+.m-invoice-text{font-size:12px;font-weight:600;line-height:1.5;}
+
+/* Refund */
+.m-refund-item{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-radius:10px;margin-bottom:6px;}
+.m-refund-icon{font-size:15px;flex-shrink:0;}
+.m-refund-title{font-size:12px;font-weight:700;}
+.m-refund-sub{font-size:10px;color:#888;margin-top:2px;}
+
+/* Contact */
+.m-contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:8px;}
+.m-contact-btn{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;border-radius:14px;cursor:pointer;border:none;background:#f5f5f5;}
+.m-contact-icon{font-size:28px;}
+.m-contact-name{font-size:11px;font-weight:700;}
+
+/* QR */
+.m-qr-box{background:#f9f9f7;border-radius:16px;padding:20px;text-align:center;border:1px solid #eee;margin-bottom:14px;}
+.m-qr-label{font-size:12px;color:#aaa;margin-bottom:12px;}
+.m-qr-inner{border-radius:14px;padding:16px;display:inline-block;margin-bottom:10px;}
+.m-qr-id{font-family:monospace;font-size:12px;letter-spacing:3px;color:#bbb;}
+
+/* CTA */
+.m-cta-area{padding:0 0 16px;}
+.m-cta-btn{width:100%;padding:17px;border-radius:16px;border:none;background:#FF5A1F;color:#fff;font-weight:900;font-size:17px;cursor:pointer;transition:opacity .2s;}
+.m-cta-btn:hover{opacity:.9;}
+.m-cta-success{background:#E8F5E9;border-radius:16px;padding:17px;text-align:center;font-weight:800;font-size:15px;color:#2E7D32;border:2px solid #A5D6A7;}
+.m-cta-note{text-align:center;font-size:11px;color:#bbb;margin-top:8px;padding-bottom:4px;}
+
+/* Deposit note */
+.m-deposit-note{background:#FFFBEB;border-radius:12px;padding:10px 14px;font-size:11px;color:#92400E;margin-bottom:12px;line-height:1.7;border:1px solid #FDE68A;}
+
+/* Breakdown */
+.m-breakdown{background:#f9f9f7;border-radius:14px;padding:14px 16px;font-size:13px;line-height:2;margin-bottom:14px;border:1px solid #eee;}
+.m-bd-row{display:flex;justify-content:space-between;align-items:center;}
+.m-bd-sep{border:none;border-top:1px solid #eee;margin:4px 0;}
+.m-bd-sep.dash{border-top-style:dashed;border-color:#ddd;}
+</style>
+</head>
+<body>
+<div id="app">
+
+  <!-- TOP NAV -->
+  <div id="topnav">
+    <div class="nav-logo">
+      <span class="nav-logo-fire">🔥</span>
+      <span class="nav-logo-text">Hot Codes</span>
+    </div>
+    <button class="nav-wallet" onclick="HC.toggleWallet()">
+      🎫 票夾 <span id="wallet-count" class="nav-wallet-count" style="display:none">0</span>
+    </button>
+  </div>
+
+  <!-- BROWSE VIEW -->
+  <div id="browse-view">
+
+    <!-- HERO -->
+    <div id="hero">
+      <div class="hero-sub">🌴 KENTING · 墾丁專區</div>
+      <div class="hero-title">吃喝玩樂住宿</div>
+      <div class="hero-desc">全台首創 0% 抽傭 · 佣金全數回饋會員</div>
+      <div class="hero-plan-row" id="plan-row"></div>
+      <div class="hero-rebate-note" id="rebate-note"></div>
+    </div>
+
+    <!-- SEARCH -->
+    <div id="searchbar">
+      <input class="search-input" placeholder="搜尋墾丁活動、飯店、美食…" oninput="HC.search(this.value)"/>
+    </div>
+
+    <!-- CAT TABS -->
+    <div id="cattabs"><div class="cat-inner" id="cat-inner"></div></div>
+
+    <!-- CONTENT -->
+    <div id="content-area"></div>
+
+  </div>
+
+  <!-- WALLET VIEW -->
+  <div id="wallet-view">
+    <div class="wallet-title">🎫 我的票夾</div>
+    <div id="wallet-content"></div>
+  </div>
+
+  <!-- MODAL -->
+  <div id="overlay" onclick="HC.closeModal(event)">
+    <div id="modal" onclick="event.stopPropagation()"></div>
+  </div>
+
+</div>
+<script>
+// ── DATA ─────────────────────────────────────────────────────────────────────
+const PLANS=[
+  {id:"lite", name:"廉價",icon:"🌱",color:"#78909C",rebate:0},
+  {id:"eco",  name:"經濟",icon:"🌿",color:"#26A69A",rebate:.33},
+  {id:"biz",  name:"商務",icon:"💼",color:"#FB8C00",rebate:.66},
+  {id:"first",name:"頭等",icon:"👑",color:"#C0922A",rebate:.99},
+];
+const CATS=[
+  {id:"all",   icon:"🌴",label:"全部"},
+  {id:"food",  icon:"🍽️",label:"美食餐廳"},
+  {id:"drink", icon:"🥂",label:"飲品酒吧"},
+  {id:"play",  icon:"🎯",label:"戶外活動"},
+  {id:"stay",  icon:"🏩",label:"飯店住宿"},
+  {id:"beauty",icon:"💎",label:"美容SPA"},
+];
+const TICKETS=[
+  {id:"T001",cat:"food",em:"🦞",color:"#C62828",
+   title:"後壁湖活龍蝦 雙人海鮮全餐",merchant:"後壁湖海鮮大王",area:"後壁湖漁港",
+   addr:"屏東縣恆春鎮後壁湖漁港 3 號",rating:4.9,reviews:312,
+   floor:960,orig:1680,exp:"2026-10-31",
+   tags:["現撈海鮮","2人份","含白飯湯品"],
+   desc:"嚴選當日現撈活龍蝦，搭配季節時蔬與海鮮清湯，現點現做。後壁湖漁港最知名的海鮮餐廳，每日新鮮直送。",
+   highlights:["🦞 現撈活龍蝦 1~1.5 斤，現場過磅計重","🍚 附白米飯、海鮮清湯、季節時蔬各 2 份","📍 位於後壁湖漁港內，步行即達碼頭","⏱ 用餐時間約 60~90 分鐘"],
+   includes:["雙人套餐一份","白飯湯品","季節時蔬"],
+   excludes:["額外加點另計","酒水自費"],},
+  {id:"T002",cat:"food",em:"🥩",color:"#BF360C",
+   title:"船帆石景觀餐廳 安格斯牛排套餐",merchant:"船帆石景觀餐廳",area:"船帆石",
+   addr:"屏東縣恆春鎮船帆路 52 號",rating:4.7,reviews:198,
+   floor:480,orig:780,exp:"2026-09-30",
+   tags:["海景第一排","附沙拉濃湯","含飲料"],
+   desc:"坐擁墾丁最佳海景視角，眺望船帆石奇岩美景。精選美國安格斯牛排，套餐含沙拉、濃湯、麵包、飲料一杯。",
+   highlights:["🌊 面海第一排，360° 無遮蔽海景","🥩 8oz 美國安格斯沙朗牛排","🥗 附凱薩沙拉、南瓜濃湯、蒜味麵包","🍹 含軟性飲料或果汁一杯"],
+   includes:["牛排套餐一份","沙拉濃湯麵包","飲料一杯"],
+   excludes:["酒精飲品","甜點另計"],},
+  {id:"T003",cat:"food",em:"🌽",color:"#F57F17",
+   title:"墾丁大街 碳烤玉米 10 支組",merchant:"阿嘉碳烤玉米",area:"墾丁大街",
+   addr:"屏東縣恆春鎮墾丁路夜市 A12 攤",rating:4.8,reviews:856,
+   floor:260,orig:420,exp:"2026-08-31",
+   tags:["夜市必吃","10支超值","秘製醬料"],
+   desc:"墾丁大街排隊名攤，選用彰化甜玉米，秘製醬料現刷現烤，香氣四溢。10 支組合超划算，適合多人分享。",
+   highlights:["🌽 彰化產地直送甜玉米","🔥 炭火現烤，秘製醬料手刷","🎉 10支組合，適合 4~6 人分享","🌙 夜市限定，建議傍晚後前往"],
+   includes:["碳烤玉米 10 支","秘製醬料"],
+   excludes:["飲料","其他夜市小吃"],},
+  {id:"T004",cat:"drink",em:"🥥",color:"#00695C",
+   title:"南灣現開椰子雞冰沙 買2送1",merchant:"南灣椰子專賣",area:"南灣",
+   addr:"屏東縣恆春鎮南灣路 18 號",rating:4.8,reviews:541,
+   floor:110,orig:210,exp:"2026-09-30",
+   tags:["買二送一","現開鮮椰","消暑聖品"],
+   desc:"現場劈椰、現榨椰水，加入新鮮椰肉與冰沙調製，清涼解渴。買二送一超值優惠，是炎夏墾丁必喝飲品。",
+   highlights:["🥥 現場劈開新鮮椰子","🧊 加入天然椰肉冰沙","🎁 買2杯送1杯，3杯優惠價","☀️ 南灣海灘旁，邊喝邊看海"],
+   includes:["椰子雞冰沙 3杯（買2送1）"],
+   excludes:["其他飲品"],},
+  {id:"T005",cat:"drink",em:"🍹",color:"#0277BD",
+   title:"珊瑚礁特調熱帶雞尾酒 2 杯",merchant:"Coral Bar 珊瑚吧",area:"墾丁大街",
+   addr:"屏東縣恆春鎮墾丁路 88 號 2F",rating:4.6,reviews:223,
+   floor:200,orig:380,exp:"2026-10-31",
+   tags:["夕陽景觀","調酒2杯","可換無酒精"],
+   desc:"二樓露台俯瞰墾丁大街，感受南台灣最美夕陽。調酒師特調熱帶風情雞尾酒，無酒精版可提前告知替換。",
+   highlights:["🌅 二樓露台，夕陽黃金時段最美","🍹 調酒師特調招牌熱帶系列 2 杯","🧃 可替換無酒精版本（需提前告知）","🎵 週末有現場音樂演出"],
+   includes:["特調雞尾酒 2 杯"],
+   excludes:["食物","其他飲品"],},
+  {id:"T006",cat:"play",em:"⛵",color:"#1565C0",
+   title:"南灣夕陽帆船出海 2 小時",merchant:"南灣遊艇俱樂部",area:"南灣",
+   addr:"屏東縣恆春鎮南灣漁港碼頭",rating:4.9,reviews:428,
+   floor:880,orig:1600,exp:"2026-12-31",
+   tags:["限定6人","含救生衣","夕陽限定"],
+   desc:"乘坐雙桅帆船出海，迎著墾丁南風，欣賞台灣最南端夕陽沉入巴士海峽。專業持照船長帶領，全程安全保障。",
+   highlights:["⛵ 雙桅帆船，最多 6 人小包船","🌅 黃昏出發，欣賞巴士海峽夕陽","🦺 全程配備救生衣，持照船長","📸 海上拍照打卡絕佳視角"],
+   includes:["2小時帆船出海","救生衣","專業船長"],
+   excludes:["餐點飲料","個人保險"],},
+  {id:"T007",cat:"play",em:"🏄",color:"#0288D1",
+   title:"白沙灣衝浪體驗課 含板及防寒衣",merchant:"Big Wave 衝浪學院",area:"白沙灣",
+   addr:"屏東縣恆春鎮白沙路 1 號",rating:4.8,reviews:367,
+   floor:650,orig:1200,exp:"2026-10-31",
+   tags:["教練1對2","3小時課程","初學友善"],
+   desc:"墾丁最具代表性的衝浪聖地白沙灣，國際認證教練帶領，從陸地姿勢練習到海中站立完整 3 小時課程。",
+   highlights:["🏄 國際認證教練，最多 1 對 2 教學","📋 含陸地熱身、姿勢練習、實際下水","🩱 提供衝浪板及防寒衣租借","🌊 白沙灣天然砂灘，初學最佳地點"],
+   includes:["3小時體驗課程","衝浪板","防寒衣","教練費"],
+   excludes:["個人交通","餐點","GoPro 拍攝"],},
+  {id:"T008",cat:"play",em:"🤿",color:"#006064",
+   title:"墾丁珊瑚礁浮潛半日遊",merchant:"藍灣潛水俱樂部",area:"南灣",
+   addr:"屏東縣恆春鎮南灣路 45 號",rating:4.9,reviews:512,
+   floor:520,orig:980,exp:"2026-11-30",
+   tags:["含全套裝備","教練全程陪","可加購拍攝"],
+   desc:"探索南灣清澈海底，色彩繽紛的珊瑚礁生態，熱帶魚群穿梭其中。全套浮潛裝備提供，教練全程陪同保障安全。",
+   highlights:["🤿 全套裝備提供：面鏡、蛙鞋、呼吸管","🐠 南灣珊瑚礁區，能見度高達 15 公尺","👨‍🏫 持照教練全程陪同","📷 水下攝影服務 +NT$80（選購）"],
+   includes:["浮潛裝備","教練陪同","保險"],
+   excludes:["水下攝影","個人交通"],},
+  {id:"T009",cat:"play",em:"🏍️",color:"#E65100",
+   title:"墾丁 ATV 越野四輪車 60 分鐘",merchant:"墾丁極速越野場",area:"墾丁大街",
+   addr:"屏東縣恆春鎮墾丁路 156 號",rating:4.7,reviews:289,
+   floor:580,orig:1000,exp:"2026-09-30",
+   tags:["免駕照","含安全講習","紅土地形"],
+   desc:"踏上四輪越野車，穿越墾丁特色紅土地形，挑戰各種上坡下坡。無需任何駕照，15分鐘安全講習後即可出發。",
+   highlights:["🏍️ 進口四輪越野車，安全穩定","⛰️ 墾丁特色紅土地形，獨特景觀","📋 15分鐘安全講習包含在內","🪖 提供安全帽及護具"],
+   includes:["60分鐘騎乘","安全講習","安全帽護具"],
+   excludes:["GoPro 拍攝","個人保險"],},
+  {id:"T010",cat:"play",em:"🚣",color:"#00695C",
+   title:"恆春古城 月光獨木舟夜探",merchant:"藍灣戶外俱樂部",area:"恆春古城",
+   addr:"屏東縣恆春鎮恆公路 200 號",rating:4.8,reviews:156,
+   floor:720,orig:1400,exp:"2026-10-31",
+   tags:["夜間出發","限定10人","預約制"],
+   desc:"月光下划著獨木舟穿梭恆春古城外圍水域，感受南台灣夜晚靜謐之美。限定小團出發，需提前預約，非常搶手。",
+   highlights:["🌙 月光夜間出發，限定氛圍體驗","🚣 雙人獨木舟，適合情侶或好友","🔦 提供頭燈及防水袋","👥 限定 10 人小團，預約制出發"],
+   includes:["獨木舟及槳","頭燈","防水袋","教練帶領"],
+   excludes:["個人交通","餐點"],},
+  {id:"T011",cat:"stay",em:"🏨",color:"#1A237E",
+   title:"墾丁凱撒大飯店 豪華海景雙人房",merchant:"墾丁凱撒大飯店",area:"墾丁大街",
+   addr:"屏東縣恆春鎮墾丁路 6 號",rating:4.8,reviews:1243,
+   floor:3600,orig:6800,exp:"2026-12-31",
+   tags:["直面大海","含早餐2份","泳池無限"],
+   desc:"墾丁指標性五星飯店，豪華海景客房面向太平洋，一覺醒來即是無邊際海景。含自助早餐兩份及無限次使用多個泳池。",
+   highlights:["🌊 高樓層海景客房，太平洋無遮蔽視野","🍳 含自助早餐 2 份，品項豐富","🏊 無限次使用室外及室內泳池","🅿️ 含免費停車位","🛁 獨立浴缸，備品齊全"],
+   includes:["豪華雙人房1晚","自助早餐2份","無限泳池","停車"],
+   excludes:["SPA服務","Mini Bar","客房餐飲"],},
+  {id:"T012",cat:"stay",em:"🌅",color:"#BF360C",
+   title:"夏都沙灘酒店 蜜月海景套房",merchant:"夏都沙灘酒店",area:"白沙灣",
+   addr:"屏東縣恆春鎮白沙路 451 號",rating:4.9,reviews:876,
+   floor:5200,orig:9800,exp:"2026-12-31",
+   tags:["沙灘直通","私人陽台","含SPA"],
+   desc:"全台唯一緊鄰白沙灣海灘的精品酒店，蜜月套房附私人陽台直對海灘，含雙人豐盛早餐及精油按摩體驗各一次。",
+   highlights:["🏖️ 沙灘直通，從房間即可踏上白沙灣","🌅 私人陽台，欣賞日出及夕陽","🍳 含雙人豐盛早餐（房內供應）","💆 附贈精油按摩體驗各 1 次（90分鐘）","💐 蜜月套房含玫瑰花瓣佈置"],
+   includes:["蜜月套房1晚","雙人早餐","精油按摩x2","花瓣佈置"],
+   excludes:["機場接送","酒水","其他SPA"],},
+  {id:"T013",cat:"stay",em:"🌴",color:"#1B5E20",
+   title:"墾丁福華渡假飯店 親子家庭四人房",merchant:"墾丁福華渡假飯店",area:"墾丁大街",
+   addr:"屏東縣恆春鎮墾丁路 2 號",rating:4.7,reviews:934,
+   floor:3900,orig:7200,exp:"2026-12-31",
+   tags:["4人家庭","兒童樂園","含早餐4份"],
+   desc:"親子家庭首選的五星度假飯店，四人家庭客房寬敞舒適，飯店設有兒童水樂園，小朋友可免費無限入場。",
+   highlights:["👨‍👩‍👧‍👦 寬敞家庭房，可住 2 大 2 小","🎢 兒童水樂園免費無限入場","🍳 含豐盛自助早餐 4 份","🅿️ 免費停車","🎠 飯店附設多種兒童遊樂設施"],
+   includes:["家庭四人房1晚","自助早餐4份","兒童樂園","停車"],
+   excludes:["大人SPA","Mini Bar"],},
+  {id:"T014",cat:"stay",em:"🛏️",color:"#004D40",
+   title:"南灣精品民宿 頂樓海景大床房",merchant:"浪人南灣精品民宿",area:"南灣",
+   addr:"屏東縣恆春鎮南灣路 101 號",rating:4.9,reviews:412,
+   floor:1600,orig:3200,exp:"2026-12-31",
+   tags:["頂樓觀海","含手作早餐","免費單車"],
+   desc:"僅 8 間客房的精品民宿，頂樓觀海台 180° 環繞南灣海景，夜晚看星星、聽海浪聲。含手作早餐及免費單車租用。",
+   highlights:["🌊 頂樓觀海台，180° 南灣全景","🥞 主人手作早餐，每日不同菜單","🚲 免費單車租借，探索周邊","⭐ 僅 8 間客房，私密精品體驗","🌙 夜晚可在頂樓看星星"],
+   includes:["大床房1晚","手作早餐2份","單車租借"],
+   excludes:["停車（需另詢問）","寵物不可入住"],},
+  {id:"T015",cat:"beauty",em:"💆",color:"#4A148C",
+   title:"悠活麗緻 海洋礦物鹽全身SPA 90分",merchant:"悠活麗緻渡假村SPA館",area:"墾丁大街",
+   addr:"屏東縣恆春鎮墾丁路 168 號",rating:4.9,reviews:678,
+   floor:1050,orig:2200,exp:"2026-10-31",
+   tags:["海洋礦物鹽","全身90分","含藥草茶"],
+   desc:"使用墾丁海洋礦物鹽搭配有機精油，從頭到腳全身去角質按摩，消除旅途疲勞，恢復肌膚光澤，含花草茶歡迎飲。",
+   highlights:["🧂 墾丁特有海洋礦物鹽去角質","💆 全身精油舒壓按摩 90 分鐘","🫖 療程前後提供花草茶","👗 備有專屬 SPA 袍及個人備品","🛁 私人包廂，隱密舒適"],
+   includes:["90分鐘全身SPA","花草茶","SPA袍"],
+   excludes:["臉部護理","額外精油升級"],},
+  {id:"T016",cat:"beauty",em:"🧖",color:"#311B92",
+   title:"珊瑚麗人 珊瑚礦物深層泥膜護理",merchant:"珊瑚麗人美容中心",area:"南灣",
+   addr:"屏東縣恆春鎮南灣路 33 號 2F",rating:4.7,reviews:345,
+   floor:620,orig:1280,exp:"2026-09-30",
+   tags:["珊瑚萃取","深層清潔","美白保濕"],
+   desc:"萃取墾丁珊瑚礁特有礦物成分調製獨家泥膜，敷面 30 分鐘深層清潔毛孔，搭配穴位按摩，讓肌膚煥發光彩。",
+   highlights:["🪸 墾丁珊瑚礁礦物萃取獨家配方","🫧 深層清潔毛孔，去除老廢角質","✨ 美白保濕雙效合一","💆 臉部穴位按摩舒緩","🧴 療程後提供保養品試用包"],
+   includes:["珊瑚泥膜護理","穴位按摩","保養品試用"],
+   excludes:["全身護理","頭皮護理"],},
+];
+
+// ── STATE ────────────────────────────────────────────────────────────────────
+let planId="eco", cat="all", keyword="";
+let wallet=[], bought=new Set();
+let openSec="pay", payMode="full", modalId=null;
+let showWallet=false;
+
+// ── HELPERS ──────────────────────────────────────────────────────────────────
+const $=id=>document.getElementById(id);
+const plan=()=>PLANS.find(p=>p.id===planId);
+const fmt=n=>Number(n).toLocaleString('zh-TW');
+const calcP=(floor,orig,pid)=>{const p=PLANS.find(x=>x.id===pid);return Math.round(orig-(orig-floor)*(p?p.rebate:0));};
+const calcS=(floor,orig,pid)=>{const p=PLANS.find(x=>x.id===pid);return Math.round((orig-floor)*(p?p.rebate:0));};
+const stars=n=>'★'.repeat(Math.floor(n))+(n%1>=.5?'½':'');
+
+function makeQR(seed,color,size){
+  size=size||120;const cells=16,cs=size/cells;
+  let s=seed.split("").reduce((a,c)=>a+c.charCodeAt(0),0);
+  const r=()=>{s=(s*1664525+1013904223)&0xffffffff;return(s>>>0)/0xffffffff;};
+  let out="";
+  for(let row=0;row<cells;row++)for(let col=0;col<cells;col++){
+    let f;const inF=(row<6&&col<6)||(row<6&&col>=cells-6)||(row>=cells-6&&col<6);
+    if(inF){const lr=row<6?row:row-(cells-6),lc=col<6?col:col-(cells-6);f=lr===0||lr===5||lc===0||lc===5||(lr>=2&&lr<=3&&lc>=2&&lc<=3);}
+    else f=r()>0.46;
+    if(f)out+=`<rect x="${(col*cs).toFixed(1)}" y="${(row*cs).toFixed(1)}" width="${(cs-.5).toFixed(1)}" height="${(cs-.5).toFixed(1)}" fill="${color}" rx="1"/>`;
+  }
+  return`<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" xmlns="http://www.w3.org/2000/svg">${out}</svg>`;
+}
+
+// ── RENDER ───────────────────────────────────────────────────────────────────
+function renderHeader(){
+  const p=plan();
+  // plan buttons
+  $('plan-row').innerHTML=PLANS.map(pp=>`
+    <button class="hero-plan-btn${pp.id===planId?' on':''}" onclick="HC.setPlan('${pp.id}')">
+      <div class="hero-plan-em">${pp.icon}</div>
+      <div class="hero-plan-rebate">${Math.round(pp.rebate*100)}%</div>
+      <div class="hero-plan-name">${pp.name}</div>
+    </button>`).join('');
+  // rebate note
+  $('rebate-note').innerHTML=p.rebate>0
+    ?`${p.icon} ${p.name}：每張票券享 <strong>${Math.round(p.rebate*100)}%</strong> 佣金回饋折扣`
+    :`🌱 廉價會員以<strong>原價</strong>購票，升級享佣金回饋`;
+}
+
+function renderCats(){
+  const p=plan();
+  $('cat-inner').innerHTML=CATS.map(c=>`
+    <button class="cat-btn${c.id===cat?' on':''}" onclick="HC.setCat('${c.id}')">
+      <span class="cat-btn-icon">${c.icon}</span>
+      <span>${c.label}</span>
+    </button>`).join('');
+}
+
+function getFiltered(){
+  let list=cat==="all"?TICKETS:TICKETS.filter(t=>t.cat===cat);
+  if(keyword) list=list.filter(t=>t.title.includes(keyword)||t.merchant.includes(keyword)||t.area.includes(keyword));
+  return list;
+}
+
+function renderContent(){
+  const list=getFiltered();
+  const p=plan();
+  const catLabel=CATS.find(c=>c.id===cat)?.label;
+
+  if(list.length===0){$('content-area').innerHTML=`<div style="text-align:center;padding:60px 20px;color:#bbb"><div style="font-size:56px;margin-bottom:12px">🔍</div><div style="font-size:15px;font-weight:700">找不到相關票券</div></div>`;return;}
+
+  // Featured (top 3)
+  const featured=list.slice(0,3);
+  const rest=list.slice(3);
+
+  let html=`<div class="sec-head"><div class="sec-title">${CATS.find(c=>c.id===cat)?.icon} ${cat==="all"?"精選推薦":catLabel}<span class="sec-count">${list.length} 件</span></div></div>`;
+
+  // Horizontal scroll featured
+  html+=`<div class="feat-scroll">`;
+  featured.forEach(t=>{
+    const paid=calcP(t.floor,t.orig,planId);
+    const saved=calcS(t.floor,t.orig,planId);
+    const pct=Math.round(saved/t.orig*100);
+    html+=`<div class="feat-card" onclick="HC.openModal('${t.id}')">
+      <div class="feat-card-img" style="background:linear-gradient(135deg,${t.color}dd,${t.color}88)">
+        <span style="font-size:60px">${t.em}</span>
+        ${pct>0?`<div class="feat-card-badge">省 ${pct}%</div>`:''}
+      </div>
+      <div class="feat-card-body">
+        <div class="feat-card-cat">${CATS.find(c=>c.id===t.cat)?.icon} ${CATS.find(c=>c.id===t.cat)?.label}</div>
+        <div class="feat-card-title">${t.title}</div>
+        <div class="feat-card-merchant">📍 ${t.area} · ${t.merchant}</div>
+        <div class="feat-card-bottom">
+          <div>
+            <div class="feat-card-price">NT$${fmt(paid)}</div>
+            ${saved>0?`<div class="feat-card-orig">NT$${fmt(t.orig)}</div>`:''}
+          </div>
+          <div class="feat-card-stars">${stars(t.rating)} ${t.rating} (${t.reviews})</div>
+        </div>
+      </div>
+    </div>`;
+  });
+  html+=`</div>`;
+
+  // Rest as list cards
+  if(rest.length>0){
+    html+=`<div class="sec-head"><div class="sec-title">所有${catLabel||'票券'}</div></div>`;
+    html+=`<div class="list-wrap">`;
+    rest.forEach(t=>{
+      const paid=calcP(t.floor,t.orig,planId);
+      const saved=calcS(t.floor,t.orig,planId);
+      const pct=Math.round(saved/t.orig*100);
+      html+=`<div class="list-card" onclick="HC.openModal('${t.id}')">
+        <div class="list-card-img" style="background:linear-gradient(135deg,${t.color}dd,${t.color}66)">
+          <span>${t.em}</span>
+          ${pct>0?`<div class="list-card-save">省${pct}%</div>`:''}
+        </div>
+        <div class="list-card-body">
+          <div class="list-card-cat">${CATS.find(c=>c.id===t.cat)?.icon} ${CATS.find(c=>c.id===t.cat)?.label}</div>
+          <div class="list-card-title">${t.title}</div>
+          <div class="list-card-merchant">📍 ${t.area} · ${t.merchant}</div>
+          <div class="list-card-tags">${t.tags.map(g=>`<span class="list-card-tag">${g}</span>`).join('')}</div>
+          <div class="list-card-bottom">
+            <div>
+              <div class="list-card-price">NT$${fmt(paid)}</div>
+              ${saved>0?`<div class="list-card-orig">NT$${fmt(t.orig)}</div>`:''}
+            </div>
+            <div class="list-card-stars">${stars(t.rating)} ${t.rating}</div>
+          </div>
+        </div>
+      </div>`;
+    });
+    html+=`</div>`;
+  }
+  html+=`<div style="height:32px"></div>`;
+  $('content-area').innerHTML=html;
+}
+
+function renderWalletView(){
+  const p=plan();
+  if(wallet.length===0){
+    $('wallet-content').innerHTML=`
+      <div class="wallet-empty">
+        <div class="wallet-empty-icon">🎫</div>
+        <div class="wallet-empty-text">票夾是空的</div>
+        <div>去探索墾丁精彩活動吧！</div>
+        <button class="wallet-empty-btn" onclick="HC.toggleWallet()">立即探索 →</button>
+      </div>`;
+  } else {
+    $('wallet-content').innerHTML=wallet.map(t=>{
+      const paid=calcP(t.floor,t.orig,planId);
+      return`<div class="wallet-item">
+        <div class="wallet-item-em" style="background:linear-gradient(160deg,${t.color}dd,${t.color}66)">${t.em}</div>
+        <div class="wallet-item-body">
+          <div class="wallet-item-title">${t.title}</div>
+          <div class="wallet-item-sub">📍 ${t.area} · ${t.merchant}</div>
+          <div><span class="wallet-item-price">NT$${fmt(paid)}</span><span class="wallet-item-exp">到期 ${t.exp}</span></div>
+        </div>
+        <div class="wallet-item-qr-btn"><button onclick="HC.openModal('${t.id}')">QR →</button></div>
+      </div>`;
+    }).join('');
+  }
+}
+
+function renderModal(){
+  const t=TICKETS.find(x=>x.id===modalId);
+  if(!t) return;
+  const p=plan();
+  const pool=t.orig-t.floor;
+  const paid=calcP(t.floor,t.orig,planId);
+  const saved=calcS(t.floor,t.orig,planId);
+  const depOrig=Math.round(t.orig*.3);
+  const depFloor=Math.round(t.floor*.3);
+  const dispPaid=payMode==="full"?paid:calcP(depFloor,depOrig,planId);
+  const dispSaved=payMode==="full"?saved:calcS(depFloor,depOrig,planId);
+  const isBought=bought.has(t.id);
+  const catL=CATS.find(c=>c.id===t.cat);
+
+  const secHTML=(key,icon,title,body)=>`
+    <div class="m-section">
+      <button class="m-section-btn" onclick="HC.toggleSec('${key}')">
+        <span class="m-section-icon">${icon}</span>
+        <span class="m-section-label">${title}</span>
+        <span class="m-section-arrow${openSec===key?' open':''}">▾</span>
+      </button>
+      <div class="m-section-body${openSec===key?' open':''}">${body}</div>
+    </div>`;
+
+  const payBody=`
+    <p style="font-size:12px;color:#666;margin-bottom:12px;line-height:1.7">⚠️ <strong>所有付款由商家自行收取</strong>，Hot Codes 不介入任何金流交易。</p>
+    <div class="m-pay-methods">
+      ${[['💚','LINE Pay','感應支付','#06C755'],['🔵','街口支付','掃碼付款','#2563EB'],['💳','信用卡','Visa/Master','#546E7A'],['💵','現金','現場收款','#2E7D32']].map(([ic,lb,sb,cl])=>`
+        <div class="m-pay-method" style="background:${cl}10;border-color:${cl}25">
+          <span class="m-pay-method-icon">${ic}</span>
+          <div><div class="m-pay-method-name" style="color:${cl}">${lb}</div><div class="m-pay-method-sub">${sb}</div></div>
+        </div>`).join('')}
+    </div>
+    <div class="m-notice" style="background:#FFF8E1;border:1px solid #FFE082;color:#795548">
+      💡 請至商家現場出示票券 QR Code，由商家核銷後依選擇方式付款。
+    </div>`;
+
+  const invoiceBody=`
+    <div class="m-notice" style="background:#E3F2FD;border:1px solid #90CAF9;color:#1565C0;margin-bottom:10px">
+      📋 <strong>發票由商家自行開立</strong>，與 Hot Codes 平台無關。
+    </div>
+    ${[['✅','#E8F5E9','#2E7D32',`商家依票券原價 NT$${fmt(t.orig)} 開立發票`],['✅','#E8F5E9','#2E7D32','電子發票或紙本二聯式，依商家設定'],['✅','#E8F5E9','#2E7D32','需統編請於現場告知商家'],['ℹ️','#F5F5F5','#757575','Hot Codes 不開立商品發票，僅收取年費']].map(([ic,bg,tc,tx])=>`
+      <div class="m-invoice-item" style="background:${bg};border:1px solid ${tc}22">
+        <span class="m-invoice-icon">${ic}</span>
+        <span class="m-invoice-text" style="color:${tc}">${tx}</span>
+      </div>`).join('')}`;
+
+  const refundBody=`
+    ${[['✅','使用前 48 小時可申請全額退票','請聯繫商家辦理退款','#E8F5E9','#1B5E20'],['🟡','使用前 24 小時申請','退款 70%，另收 30% 手續費','#FFFDE7','#E65100'],['❌','使用前 24 小時內','恕不受理退票申請','#FFEBEE','#B71C1C'],['🔁','換票服務','同類型商品可申請換票，需商家確認','#E3F2FD','#0D47A1']].map(([ic,ti,su,bg,tc])=>`
+      <div class="m-refund-item" style="background:${bg};border:1px solid ${tc}22">
+        <span class="m-refund-icon">${ic}</span>
+        <div><div class="m-refund-title" style="color:${tc}">${ti}</div><div class="m-refund-sub">${su}</div></div>
+      </div>`).join('')}`;
+
+  const contactBody=`
+    <div class="m-contact-grid">
+      ${[['💬','LINE','#06C755'],['💚','WhatsApp','#25D366'],['🔴','WeChat','#07C160']].map(([ic,lb,cl])=>`
+        <button class="m-contact-btn" style="background:${cl}12;border:1px solid ${cl}25" onclick="HC.contact('${lb}')">
+          <span class="m-contact-icon">${ic}</span>
+          <span class="m-contact-name" style="color:${cl}">${lb}</span>
+        </button>`).join('')}
+    </div>
+    <div style="text-align:center;font-size:11px;color:#aaa;margin-top:6px">點擊開啟對應 App，向商家詢問細節或預約時間</div>`;
+
+  $('modal').innerHTML=`
+    <div class="m-hero" style="background:linear-gradient(160deg,${t.color}ff,${t.color}88)">
+      <span class="m-hero-em">${t.em}</span>
+      <div class="m-hero-overlay"></div>
+      <button class="m-hero-close" onclick="HC.closeModal()">×</button>
+      <div class="m-hero-bottom">
+        <div class="m-hero-cat">${catL.icon} ${catL.label}</div>
+        <div class="m-hero-title">${t.title}</div>
+      </div>
+    </div>
+
+    <div class="m-body">
+      <!-- Merchant -->
+      <div class="m-merchant">
+        <div class="m-merchant-avatar" style="background:${t.color}18">${t.em}</div>
+        <div>
+          <div class="m-merchant-name">${t.merchant}</div>
+          <div class="m-merchant-area">📍 ${t.area} · ${t.addr}</div>
+        </div>
+        <div class="m-merchant-badge">✓ 已認證</div>
+      </div>
+
+      <!-- Stars -->
+      <div class="m-stars">
+        <span class="m-stars-val">${t.rating}</span>
+        <span class="m-stars-row">${stars(t.rating)}</span>
+        <span class="m-stars-count">(${t.reviews} 則評價)</span>
+      </div>
+
+      <!-- Tags -->
+      <div class="m-tags">${t.tags.map(g=>`<span class="m-tag">${g}</span>`).join('')}</div>
+
+      <!-- Price box -->
+      <div class="m-price-box">
+        <div class="m-price-plan">${p.icon} ${p.name} 實付價格</div>
+        <div class="m-price-main">NT$${fmt(dispPaid)}</div>
+        ${dispPaid<t.orig?`<div class="m-price-orig">原價 NT$${fmt(t.orig)}</div>`:''}
+        ${dispSaved>0?`<div class="m-price-save">💰 省 NT$${fmt(dispSaved)}</div>`:''}
+        <div class="m-plan-compare">
+          ${PLANS.map(pp=>{const pp2=calcP(t.floor,t.orig,pp.id),mine=pp.id===planId;
+            return`<div class="m-plan-item${mine?' me':''}">
+              <div class="m-plan-em">${pp.icon}</div>
+              <div class="m-plan-price" style="color:${mine?'#FF5A1F':'#bbb'}">NT$${fmt(pp2)}</div>
+              <div class="m-plan-name">${pp.name}</div>
+            </div>`;}).join('')}
+        </div>
+      </div>
+
+      <!-- Pay mode -->
+      <div class="m-pay-toggle">
+        <button class="m-pay-btn${payMode==='full'?' on':''}" onclick="HC.setPayMode('full')">💳 全額付款</button>
+        <button class="m-pay-btn${payMode==='deposit'?' on':''}" onclick="HC.setPayMode('deposit')">🤝 訂金 30%</button>
+      </div>
+      ${payMode==='deposit'?`<div class="m-deposit-note">💡 訂金 NT$${fmt(dispPaid)}，尾款 NT$${fmt(t.orig-depOrig)} 由商家現場收取。<br/>商家依全額 NT$${fmt(t.orig)} 開立發票。</div>`:''}
+
+      <!-- Breakdown -->
+      <div class="m-breakdown">
+        <div class="m-bd-row"><span style="color:#888">原價</span><span style="font-weight:700">NT$${fmt(t.orig)}</span></div>
+        <div class="m-bd-row"><span style="color:#888">佣金空間</span><span>NT$${fmt(pool)}</span></div>
+        <hr class="m-bd-sep"/>
+        <div class="m-bd-row"><span style="color:#FF5A1F;font-weight:700">${p.icon} ${p.name}回饋 ${Math.round(p.rebate*100)}%</span><span style="color:#FF5A1F;font-weight:700">－NT$${fmt(calcS(t.floor,t.orig,planId))}</span></div>
+        <hr class="m-bd-sep dash"/>
+        <div class="m-bd-row"><span style="font-weight:800;font-size:14px">你實付</span><span style="font-weight:900;color:#FF5A1F;font-size:22px">NT$${fmt(paid)}</span></div>
+      </div>
+
+      <!-- Description -->
+      <div class="m-desc-title">關於此體驗</div>
+      <div class="m-desc-text">${t.desc}</div>
+
+      <!-- Highlights -->
+      <div class="m-desc-title">活動亮點</div>
+      <div class="m-highlights" style="margin-bottom:16px">
+        ${t.highlights.map(h=>`<div class="m-highlight-item"><span class="m-highlight-icon">${h.slice(0,2)}</span><span class="m-highlight-text">${h.slice(2)}</span></div>`).join('')}
+      </div>
+
+      <!-- Includes / Excludes -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px">
+        <div style="background:#E8F5E9;border-radius:14px;padding:14px">
+          <div class="m-inc-title"><span>✅</span>包含項目</div>
+          ${t.includes.map(i=>`<div class="m-inc-item"><span class="m-inc-dot" style="color:#2E7D32">●</span><span>${i}</span></div>`).join('')}
+        </div>
+        <div style="background:#FFEBEE;border-radius:14px;padding:14px">
+          <div class="m-inc-title"><span>❌</span>不包含</div>
+          ${t.excludes.map(i=>`<div class="m-inc-item"><span class="m-inc-dot" style="color:#C62828">●</span><span>${i}</span></div>`).join('')}
+        </div>
+      </div>
+
+      <!-- Accordions -->
+      ${secHTML('pay','💳','現場付款方式（商家自行收款）',payBody)}
+      ${secHTML('invoice','🧾','發票 & 收據（商家開立）',invoiceBody)}
+      ${secHTML('refund','🔄','取消 & 退換票規則',refundBody)}
+      ${secHTML('contact','💬','聯絡商家',contactBody)}
+
+      <!-- QR / CTA -->
+      ${isBought?`
+        <div class="m-qr-box">
+          <div class="m-qr-label">📱 出示此 QR Code 給商家，完成核銷後付款</div>
+          <div class="m-qr-inner" style="background:${t.color}12">${makeQR(t.id+t.title,t.color)}</div>
+          <div class="m-qr-id">HC-${t.id}-${planId.toUpperCase()}</div>
+        </div>
+        <div class="m-cta-area">
+          <div class="m-cta-success">✅ 票券已購買，請出示 QR Code</div>
+        </div>`:`
+        <div class="m-cta-area">
+          <button class="m-cta-btn" onclick="HC.buy('${t.id}')">
+            ${payMode==='full'?'立即購票':'付訂金預約'} · NT$${fmt(dispPaid)}
+          </button>
+          <div class="m-cta-note">購票完成後取得 QR Code，至商家現場核銷並付款</div>
+        </div>`}
+    </div>`;
+  $('overlay').style.display='flex';
+}
+
+// ── CONTROLLER ───────────────────────────────────────────────────────────────
+const HC={
+  init(){renderHeader();renderCats();renderContent();},
+  setPlan(id){planId=id;renderHeader();renderCats();renderContent();if(showWallet)renderWalletView();if($('overlay').style.display==='flex')renderModal();},
+  setCat(id){cat=id;renderCats();renderContent();},
+  search(v){keyword=v;renderContent();},
+  toggleWallet(){
+    showWallet=!showWallet;
+    $('browse-view').style.display=showWallet?'none':'block';
+    $('wallet-view').style.display=showWallet?'block':'none';
+    if(showWallet)renderWalletView();
+  },
+  openModal(id){modalId=id;payMode='full';openSec='pay';renderModal();},
+  closeModal(e){if(!e||e.target===$('overlay')){$('overlay').style.display='none';modalId=null;}},
+  toggleSec(k){openSec=openSec===k?null:k;renderModal();},
+  setPayMode(m){payMode=m;renderModal();},
+  buy(id){
+    if(!wallet.find(t=>t.id===id))wallet.push(TICKETS.find(t=>t.id===id));
+    bought.add(id);
+    const b=$('wallet-count');b.textContent=wallet.length;b.style.display='inline';
+    renderModal();
+  },
+  contact(app){alert('即將開啟 '+app+'，請向商家詢問票券細節或預約時間。');},
+};
+
+HC.init();
+</script>
+</body>
+</html>
